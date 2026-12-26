@@ -1,0 +1,8 @@
+.env
+.env.*
+*.pem
+*.key
+*.exe
+go.work
+go.work.sum
+coverage.out
