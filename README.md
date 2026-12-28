@@ -1,6 +1,16 @@
 # resilient-otel-go
 
-Primer puerto Go de [resilient-otel 0.4.0](https://github.com/valianx/resilient-otel/tree/390bfc2). Proveedores locales de OpenTelemetry para trazas, métricas y logs. Requiere Go 1.27.1 o compatible. Usa acceso Git y GOPRIVATE para github.com/valianx si instalas con `go get github.com/valianx/resilient-otel-go@main` antes del primer tag. El módulo tiene versionado propio.
+Primer puerto Go de [resilient-otel 0.4.0](https://github.com/valianx/resilient-otel/tree/390bfc2). Proveedores locales de OpenTelemetry para trazas, métricas y logs. Requiere Go 1.27.1 o compatible. El módulo tiene versionado propio.
+
+## Instalación
+
+```sh
+go get github.com/valianx/resilient-otel-go@main
+```
+
+Hasta el primer tag, Go fija una pseudoversión en tu go.mod.
+
+[Guía técnica](docs/API.md) · [Arquitectura y reglas](docs/GOVERNANCE.md) · [Ejemplo ejecutable](example_test.go) · [Cómo aportar](CONTRIBUTING.md) · [Seguridad](SECURITY.md) · [Cambios](CHANGELOG.md) · [Licencia MIT](LICENSE)
 
 ## Ejemplo local
 
